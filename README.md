@@ -4,7 +4,7 @@ Static GitHub Pages portfolio.
 
 ## Resume updates
 
-Current approved resume: [29 October 2026](Chua_Siok_Cheng_AI_Engineer_Resume_2026-10-29.pdf).
+Current approved resume: [1 December 2026](Chua_Siok_Cheng_AI_Engineer_Resume_2026-12-01.pdf).
 The PDF is the source of truth; `resume_updated.md` is a text extraction for reference.
 
 When a newer resume is approved:
